@@ -2,7 +2,7 @@
 namespace WPGraphQLGutenberg\Server;
 
 class ServerException extends \Exception implements ClientAware {
-	public function isClientSafe() {
+	public function isClientSafe(): bool {
 		return false;
 	}
 
